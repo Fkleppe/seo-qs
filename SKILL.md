@@ -20,7 +20,7 @@ allowed-tools:
 
 # SEO Quaid & Sturm Playbook
 
-Apply the battle-tested SEO strategies from David Quaid (Primary Position, 26yr veteran)
+Apply the battle-tested SEO strategies from David Quaid (Primary Position, 20+yr veteran)
 and Edward Sturm (The Edward Show, Compact Keywords creator) to any crypto/finance website.
 
 ## Companion Files (in this skill folder)
@@ -2110,9 +2110,333 @@ npx lighthouse https://yoursite.com/page --only-categories=accessibility --view
 
 ---
 
+## Quaid's Myth Buster (the 38 SEO myths — most relevant ones)
+
+David Quaid is famous for myth-busting popular SEO advice. These are the most-cited debunkings — internalize them so you stop wasting time.
+
+### Myth 1: "E-E-A-T is a ranking system"
+
+**Reality:** E-E-A-T is a quality framework for human raters, not an algorithmic weight. Google moved E-E-A-T to its "Myths" section in the updated SEO Starter Guide. Stop paying writers to add "expertise boxes" with stock photos.
+
+**What to do instead:** Build genuine authority signals (real author credentials linked to verified profiles, real testing data, named editorial process) — these correlate with quality but aren't directly weighted as "E-E-A-T".
+
+### Myth 2: "More inbound links = better"
+
+**Reality:** Was never true; in 2026 it's actively harmful. Too many low-quality links = direct penalty (link spam policy, March 2024). Quaid: "20 contextually relevant backlinks beat 200 directory links every time."
+
+**What to do instead:** Focus on contextual mentions in industry-relevant content. One Bloomberg or DefiLlama mention beats 50 directory listings.
+
+### Myth 3: "HTML errors hurt SEO"
+
+**Reality:** Broken links and HTML validation errors are user-experience issues, not negative ranking signals. Google's crawler is forgiving.
+
+**What to do instead:** Fix broken links because they hurt UX and conversion, not because Lighthouse complains. Don't waste time on W3C validator warnings.
+
+### Myth 4: "H2+ tags are critical for keyword relevance"
+
+**Reality:** Minimal direct ranking value. Google understands content topic from the body, title, and URL — H2 weighting is overhyped by SEO tool vendors.
+
+**What to do instead:** Use H2/H3 for human readability and skim-ability (which improves dwell time). Don't keyword-stuff headings.
+
+### Myth 5: "XML sitemaps boost rankings"
+
+**Reality:** Sitemaps help Google discover URLs and let you see what's indexed in GSC. They do not increase rankings of indexed pages.
+
+**What to do instead:** Submit sitemap once via GSC + Bing Webmaster. Use it as a diagnostic tool ("which pages aren't indexed?") not as a ranking lever.
+
+### Myth 6: "AuthorRank is real"
+
+**Reality:** Quaid quote: "100% bolony." Google killed Google Authorship in 2014. There is no algorithmic weighting of "author authority" tied to byline. (E-E-A-T uses author signals as a quality proxy for raters, not as a ranking lever.)
+
+**What to do instead:** Real author bylines + sameAs schema build trust signals over time, but stop chasing "AuthorRank" hacks promoted by SEO course sellers.
+
+### Bonus myth: "Schema markup boosts ranking directly"
+
+**Reality:** Schema helps Google parse SERP features (rich results, knowledge panels) — it doesn't lift rankings of plain blue links. Useful, but not magic.
+
+**What to do instead:** Implement schema for the rich-result types Google supports for your content (Article, Product, Recipe, FAQ on dedicated FAQ pages). Skip aspirational "LLM-readable" schema.
+
+---
+
+## Quaid's LLM-SEO Bullshit List (don't waste time on these)
+
+Quaid demolished popular "LLM SEO" advice in a widely-shared X thread. These are tactics being sold as essential that simply don't work because they misunderstand how LLMs are trained and queried.
+
+### Bullshit 1: "Chunk your content for LLM consumption"
+
+LLMs don't crawl DOM chunks during training or inference. They train on full documents (or document-derived embeddings). Splitting your content into "atomic chunks" with weird HTML structure optimizes for a crawler that doesn't exist.
+
+**What's actually true:** LLMs cite content based on retrieval at inference time (RAG / Query Fan-Out via Bing/Google), and during training based on whether the document was scraped well. Both work better with normal, well-structured prose.
+
+### Bullshit 2: "Optimize Flesch reading score / clarity rewrites for LLMs"
+
+Reading-level scores are human-comprehension proxies. Pretraining doesn't weight by Flesch. LLMs ingest and learn from technical, dense, and casual prose alike.
+
+**What's actually true:** Write naturally for your audience. Technical content for technical readers; consumer content for consumers. The LLM learns from both.
+
+### Bullshit 3: "Listicles are de-ranked by AI search"
+
+Pure vibes. There is no published evidence that listicles rank worse in AI Overviews or LLM citations. In fact, lists are often EXTRACTED into AI Overviews because they're easy to summarize.
+
+**What's actually true:** Use lists when content is genuinely list-like; use prose when it isn't. Don't avoid one for the other on AI-SEO grounds.
+
+### Bullshit 4: "Schema markup makes you LLM-readable"
+
+LLMs train on raw HTML/text scraped from the web. They don't parse `<script type="application/ld+json">` blocks separately. Schema is for Google's SERP features, not LLM training.
+
+**What's actually true:** Schema helps Google rich results. LLMs cite based on text content + URL + retrieval relevance.
+
+### Bullshit 5: "Build Reddit/social signals for LLM trust"
+
+LLMs have no live social graph. They don't know your karma. Models learn from text patterns in training data — Reddit content gets cited because Reddit is heavily scraped, NOT because the model "trusts" upvoted content algorithmically.
+
+**What's actually true:** Get mentioned in *content that LLMs train on*. Reddit threads, Bitcointalk, dev.to, Medium, Stack Overflow, news articles — all of these are training data. Karma per se doesn't matter.
+
+### Bottom line
+
+LLM visibility comes from: **(1) being mentioned in widely-scraped, well-formatted content; (2) ranking on Google/Bing for queries the LLM fans out to; (3) having a unique, datable, attributable claim that's worth citing.** Everything else marketed as "LLM SEO" is selling course access.
+
+---
+
+## Sturm's Signature Formulas & Quotes (memorize these)
+
+Edward Sturm has a few formulas that surface repeatedly across his podcast and articles. Save them as templates.
+
+### The Compact Keyword Formula
+
+```
+[bottom-of-funnel keyword] + for + [plural modifier]
+```
+
+Examples:
+- "Collaboration software for distributed teams"
+- "Tax software for crypto traders"
+- "Forex broker for Norwegian residents"
+- "Perp DEX for institutional traders"
+- "Tesla mattress for couples"
+- "Crypto exchange for low fees"
+
+The `for + [plural modifier]` does two things: signals high intent (someone has narrowed down), and dramatically reduces competition (most pages target the broad term).
+
+### The Title Formula (page + YouTube)
+
+> "Write the title as if it's a search result AND a clickbait headline at the same time."
+
+Translation: keyword first (for search), specific value/promise (for click). Specifity beats creativity.
+
+✅ "Best Tesla Mattress for Cold Weather (Tested -10°C)"
+✅ "Hyperliquid Referral Code: 11.7% Rakeback (Apr 2026)"
+❌ "Sleep Better in Your Tesla This Winter" (no keyword first, no specific value)
+❌ "The Ultimate Guide to Crypto Exchanges" (no specific value)
+
+### The "Solutions Convert. Questions Don't." rule
+
+Sturm's most-quoted line. Decision filter for every keyword:
+
+> *"One is a question. The other is a solution. Solutions convert. Questions don't."*
+
+Apply this when picking what to target:
+
+- ❌ "What is funding rate?" → question, no purchase intent, ChatGPT answers it directly
+- ✅ "Best perp DEX with negative funding rate" → solution, high purchase intent, hard for AI to answer without your data
+- ❌ "How does Tesla camping work?" → question, low intent
+- ✅ "Best Tesla mattress under $300 with built-in pump" → solution, high intent
+
+### Sturm's Pareto SEO 7-point list (verbatim)
+
+> *"That's 70% of on-page SEO. Really."*
+
+Per Sturm, this is the entire on-page SEO that actually moves the needle. Everything else is noise:
+
+1. Connect Google Search Console
+2. Generate and submit sitemap
+3. Submit URL via GSC every time you publish or update
+4. Page title with target keyword
+5. Meta description
+6. Internal linking on natural anchors
+7. Short FAQ section where it makes sense
+
+Implications: schema beyond basics, AMP, Open Graph optimization, rel=canonical edge cases — all sub-Pareto. Get the 7 right, then move to off-page.
+
+---
+
+## Internal Linking — The Monthly Audit Tactic (Quaid)
+
+Most SEOs treat internal linking as set-and-forget. Quaid: that's the single biggest mistake.
+
+### The first rule of internal linking
+
+**Internal links from non-ranking pages do nothing.** Authority flows only from pages that already rank, get traffic, and pass quality signals.
+
+### The monthly audit (do this on the 1st of every month)
+
+1. **Open GSC → Performance → Pages.** Sort by impressions desc.
+2. **Identify your top 20 ranking pages** (those getting impressions and clicks).
+3. **Open Position filter → 8-20.** This is your "almost there" cohort.
+4. For each "almost there" page:
+   - Find a top-20 ranking page on a closely-related topic
+   - Add an internal link from the ranking page to the almost-there page
+   - Use a natural, varied anchor (don't repeat exact-match anchors)
+5. **Within 2-4 weeks**, the almost-there pages move into top-10 — sometimes top-3.
+
+### Why this works
+
+Authority accumulates on ranking pages. Adding an outbound internal link from a ranking page is *free* PageRank transfer. Most sites have 50+ stuck pages that would benefit from this single tactic.
+
+### The mistake to avoid
+
+❌ Adding internal links from your homepage to every page (PageRank dilution)
+❌ Adding internal links from low-authority blog posts that don't rank themselves
+❌ Same anchor text everywhere (keyword stuffing pattern)
+❌ Linking just because the keyword appears in body text
+
+### Move-from-winners-to-almost-there (the 5-min monthly task)
+
+```
+1. GSC: Filter Position 1-3, sort by clicks desc → "winners"
+2. GSC: Filter Position 8-20 → "almost there"
+3. For each almost-there:
+   - Pick the most topically-related winner
+   - Add ONE contextual internal link from winner → almost-there
+   - Vary anchor text from previous links
+4. Re-check positions in 2-4 weeks
+```
+
+This is 20% of Quaid's agency work — and it works on every site he's tested.
+
+---
+
+## "Crawled — Currently Not Indexed" Diagnosis
+
+Per Quaid, this is one of the most misunderstood GSC reports.
+
+### What it actually means
+
+Google's crawler visited your URL but the indexer chose not to add it to the index. **It is rarely a crawl budget problem.** It is almost always:
+
+1. **Authority problem** — your site doesn't have enough domain trust to "afford" indexing this page
+2. **Quality problem** — Google's quality classifier scored the page below threshold
+3. **Duplication problem** — Google chose another URL as canonical for the same content
+4. **Thin content problem** — too few words / too low information gain
+
+### What WON'T fix it
+
+- ❌ Submitting the sitemap again
+- ❌ Re-requesting indexing in GSC URL Inspection (limited bypass)
+- ❌ Adding more keywords to the page
+- ❌ Adding schema markup
+- ❌ Pruning unrelated pages (rarely helps; only marginal)
+- ❌ "Crawl budget optimization" tactics (only relevant for sites > 1M URLs)
+
+### What WILL fix it
+
+1. **Add internal links FROM ranking pages** to the unindexed URL (Quaid: this is the #1 fix)
+2. **Improve content quality** — add original measurements, expand beyond competitor coverage
+3. **Acquire 1-2 contextual external links** to the URL or its parent section
+4. **Wait for next major crawl cycle** (2-6 weeks after fixes)
+
+### The aggressive option (Quaid)
+
+If a page has been "crawled, not indexed" for 6+ months despite quality, **delete or merge it**. Hanging unindexed pages dilute your domain's quality classifier signal. Cut losses.
+
+---
+
+## UGC Parallel Strategy (parasite SEO done right)
+
+Both Quaid and Sturm emphasize: when targeting compact keywords, build presence on multiple surfaces simultaneously, not sequentially.
+
+### The pattern
+
+For every compact keyword you target on your own site, *also* publish on:
+
+- **Reddit** — relevant subreddit, organic answer or text post
+- **Bitcointalk** (for crypto)
+- **dev.to** (for tech/SaaS)
+- **Medium** — full article republished or original
+- **Stack Exchange** (for technical questions)
+- **Quora** — answer to PAA-equivalent question
+- **YouTube** — short or long-form video on the same keyword
+- **LinkedIn** — text post or article (especially for B2B)
+
+### Why parallel beats sequential
+
+LLMs cite multiple sources per query. Google AI Overviews pull from 4-8 sources. If you have ONE page on your domain ranking, you might get cited once. If you have one page + Reddit + Medium + dev.to + YouTube short, you're cited 3-5 times in a single AI Overview response.
+
+### The execution rule
+
+**Don't copy-paste.** Each surface gets a tailored version:
+
+- Reddit: conversational, first-person, light promotional disclosure
+- Medium: long-form essay version with more narrative
+- dev.to: technical version with code/screenshots
+- YouTube short: 60-sec video with the same keyword first in title
+- Bitcointalk: forum-tone, contribute to existing threads where possible
+- Your site: the canonical "best version" with full data + monetization
+
+### Disclosure
+
+Always disclose affiliate or commercial interest where required by the platform's rules. Reddit auto-detects undisclosed promotion and bans accounts; Bitcointalk is more permissive but rep-system applies.
+
+### Specific tactic: build the keyword surface AROUND yourself
+
+For your top 10 compact keywords, aim for 5+ web surfaces ranking simultaneously. Even if your domain ranks #4, you might own 3 of the top 10 results across different surfaces. This is what Sturm calls "keyword neighborhood domination."
+
+---
+
+## Honeymoon Collapse + Aggressive Pruning (Quaid)
+
+A pattern Quaid calls out frequently: new sites get a Google "honeymoon" boost in the first 3-12 months, then collapse if quality is inconsistent.
+
+### The collapse pattern
+
+1. **Months 1-6:** New domain ranks easily, traffic grows
+2. **Months 6-9:** Site adds many low-quality pages chasing volume
+3. **Months 9-12:** A core update hits; entire domain drops 60-90%
+4. **Recovery:** Often takes 12-24 months IF the site is cleaned up
+
+### What causes it
+
+Google's quality classifier scores domains in aggregate. If 70% of your indexed pages are thin/templated/AI-generated, the classifier deprioritizes the WHOLE site — including your good pages.
+
+### The aggressive fix (Quaid)
+
+**The 80/20 rule applied to your site:**
+
+1. **Identify your top 20% of pages** by GSC impressions or clicks
+2. **Identify your bottom 50% of pages** — ranked nowhere, impressions near zero, no internal links pointing to them
+3. **Choose:** noindex them, merge them into pillar pages, or DELETE them
+
+Quaid is explicit: "delete is fine. Google doesn't punish removal — it rewards clean signals."
+
+### When to apply pruning
+
+- After a core update where you lost > 30% traffic
+- When you have > 100 pages and < 20% are getting any impressions
+- When you've inherited a site with legacy thin content
+- When auditing a "honeymoon collapse" recovery
+
+### When NOT to prune
+
+- Pages that get even minor referral traffic from external sources (audit Analytics first)
+- Pages that exist for legal/compliance reasons (privacy, terms, etc.)
+- Pages that contribute to topical clusters even if they don't rank individually
+- Pages that have backlinks pointing to them (redirect, don't delete)
+
+### The InsideCryptoReview pattern (your portfolio example)
+
+If a multi-locale affiliate site has, say, 4,500 indexed pages but only 200 are getting impressions:
+- Step 1: Identify the 200 winners; ensure internal linking strongly supports them
+- Step 2: Identify 1,500-2,000 pages with zero impressions for 6+ months → noindex first, monitor for 60 days, then delete
+- Step 3: Merge thin variant pages (e.g., language-only-changed pages with no localization) into stronger parents
+- Step 4: Submit cleaned sitemap, request re-crawl
+
+This often produces a 50-200% traffic recovery within 3-6 months — *more* traffic on a smaller, cleaner site.
+
+---
+
 ## Sources
 
-- David Quaid (Primary Position, "The King of SEO", 26yr veteran)
+- David Quaid (Primary Position, "The King of SEO", 20+yr veteran)
 - Edward Sturm (The Edward Show podcast, 900+ episodes, Microsoft/P&G consultant)
 - Google's [Helpful Content Guidance](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
 - Google's [Quality Rater Guidelines](https://services.google.com/fh/files/misc/hsw-sqrg.pdf) (2024 edition, 180+ pages)

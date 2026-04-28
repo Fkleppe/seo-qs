@@ -9,7 +9,7 @@ Most SEO content advice is either:
 - **Theoretical** (Google's own docs, paraphrased generically)
 - **Practitioner-only** (Quaid's tested hacks, but only available across hours of podcasts)
 
-This skill condenses 26 years of David Quaid's SEO experience + 900+ episodes of Edward Sturm's *The Edward Show* + Google's official 2024-2026 guidance into:
+This skill condenses 20+ years of David Quaid's SEO experience + 900+ episodes of Edward Sturm's *The Edward Show* + Google's official 2024-2026 guidance into:
 
 1. A **strategic playbook** for content planning, internal linking, and SERP capture
 2. A **universal LLM prompt** that produces expert-grade content for any niche
@@ -125,7 +125,7 @@ When generating ≥ 5 similar pages, the playbook enforces ≥ 4 distinct struct
 
 ## Sources
 
-- David Quaid (Primary Position, "The King of SEO", 26-year veteran)
+- David Quaid (Primary Position, "The King of SEO", 20+-year veteran)
 - Edward Sturm (The Edward Show, 900+ episodes, Microsoft/P&G consultant)
 - Google's [Helpful Content guidance](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
 - Google's [Quality Rater Guidelines (2024 edition)](https://services.google.com/fh/files/misc/hsw-sqrg.pdf)
